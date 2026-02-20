@@ -1,0 +1,236 @@
+*{
+    margin:0px;
+    padding: 0px;
+}
+header{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+header a{
+    text-decoration: none;
+    color: black;
+}
+.camp{
+    color: red;
+}
+nav{
+    display: flex;
+    gap:20px;
+}
+main{
+    background-color: white;
+    height: 100vh;
+    width: 98vw;
+    display:flex;
+}
+.home{
+    height: 300px;
+
+}.div1{
+    padding-top: 100px;
+    padding-left: 200px;
+    background-color:white;
+
+}
+.box{
+    height: 500px;
+    background-color:white;
+    margin-top: 210px;
+}
+.btn{
+    margin-top: 20px;
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border-radius: 30px;
+    border-color: white;
+    margin-left: 20px;
+}
+.box h4{
+    margin-top: 20px;
+}
+section{
+    height: 50vh;
+    width: 100vw;
+    background-color: white;
+}
+.head{
+    justify-content: center;
+    text-align: center;
+}
+.GIFTS{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.Give{
+    height: 200px;
+
+}
+.fire{
+    height: 300px;
+}
+.prnt{
+    background-color: white;
+    display: flex;
+
+}
+.things{
+    background-color:white;
+    width: 60vw;
+    margin-left: 97px;
+}
+.house{
+    background-color: white;
+}
+.things h1{
+    margin-top: 60px;
+}
+.things h3{
+    margin-top: 30px;
+}
+.things button{
+    margin-top: 30px;
+    border-color: red;
+    background-color: red;
+    color: white;
+    border-radius: 30px;
+    padding: 10px;
+}
+.head2{
+    justify-content: center;
+    text-align: center;
+}
+.prnt2{
+    background-color: white;
+    height: 50vh;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+.present{
+    background-color:bisque;
+    height: 230px;
+    text-align: center;
+    border-radius: 20px;
+
+}
+.pot{
+    height: 190px;
+}
+.prnt3{
+     height: 50vh;
+     width: 100vw;
+     background-color:white;
+     justify-content: space-evenly;
+     display: flex;
+     text-align: center;
+}
+.deer{
+    height: 100px;
+}
+.kid{
+    height: 200px;
+    background-color:bisque;
+    width: 180px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+.third{
+    height: 130px;
+    background-color: red;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+.head3{
+    text-align: center;
+}
+.prnt4{
+    background-color:red;
+    height: 300px;
+    width: 50vw;
+    display: flex;
+    margin-left: 330px;
+    border-radius: 20px;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+.kid2{
+    height: 100px;
+    width: 50vw;
+    margin-left: 30px;
+
+
+}
+.kid2 input{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.five{
+    height:200px;
+    width: 50vw;
+    margin-top: 30px;
+    
+
+}
+.msg{
+    height: 200px;
+}
+.kid2 h2{
+    color: white;
+}
+.kid2 input{
+    margin-top: 30px;
+    border-radius: 30px;
+    color: gray;
+    padding: 10px;
+    border-color: white;
+}
+.kid2 button{
+    margin-top: 10px;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-color: black;
+    
+}
+.last{
+    background-color:white;
+    height: 300px;
+    width: 100vw;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 80px;
+}
+.foot h4{
+    color: black;
+}
+.foot{
+    background-color:white;
+    height:230px ;
+    color: gray;
+    
+    
+}
+.foot img{
+    display: block;
+    margin-bottom: 10px;
+    height: 40px;
+}
+.copy{
+    margin-bottom: 20px;
+}
+body{
+    overflow-x: hidden;
+}
+
+
+
+
+
+
